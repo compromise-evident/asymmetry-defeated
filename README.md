@@ -161,5 +161,4 @@ authentication anyone can understand and utilize in 30 seconds.
 
 ### Note
 
-This is a direct replacement for RSA authentication,
-but not for RSA secret-key agreement.
+This is a direct replacement for RSA signature.
