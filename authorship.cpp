@@ -1,8 +1,9 @@
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
 Version 11.0.0
-Infinite public authentication using any cipher you can imagine, because data
-is represented by the presence & absence of keys to lists of encrypted items.*/
+A new kind of infinite public authentication, but where
+any cipher can be used, because data is represented by the
+presence & absence of keys to lists of encrypted items.*/
 
 #include <filesystem>
 #include <fstream>
