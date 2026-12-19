@@ -156,3 +156,10 @@ evidence systems generally too complex and inaccessible,
 which led many to uncertainty in a time of great public
 distrust for government. This inspired me to build logical
 authentication anyone can understand and utilize in 30 seconds.
+
+<br>
+
+### Note
+
+This is a direct replacement for RSA authentication,
+but not for RSA secret-key agreement.
