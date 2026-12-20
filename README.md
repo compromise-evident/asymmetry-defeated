@@ -22,7 +22,7 @@ Option: |
   <img src="docs/how_it_works.png">
 </p>
 
-And just like RSA, you can publish my_fluffy_cat.png then sign it
+And just like with RSA, you can publish my_fluffy_cat.png then sign it
 by also publishing a disposable public file along with the image,
 where your personal message includes the hash of that image.
 Because your signature (number modification) is
