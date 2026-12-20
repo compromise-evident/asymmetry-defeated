@@ -27,7 +27,7 @@ by also publishing a "disposable public file" along with the image,
 where your personal message is the hash of that image.
 Because your signature (number modification) is
 "publicly verifiable yet authorized-only",
-you prove that the image if from you,
+you prove that the image is from you,
 and that its content is verbatim what you wanted to share.
 
 <br>
