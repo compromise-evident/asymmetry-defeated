@@ -22,9 +22,10 @@ Option: |
   <img src="docs/how_it_works.png">
 </p>
 
-And just like with RSA, you can publish my_fluffy_cat.png then sign it
-by also publishing a disposable public file along with the image,
-where your personal message includes the hash of that image.
+Just like with RSA, when you post anything on
+the internet as you normally would, like an image,
+you can then "sign" it by also posting a disposable public file,
+where the message includes the hash of that image.
 Because your signature (number modification) is
 publicly verifiable yet authorized-only,
 you prove that the image is from you,
