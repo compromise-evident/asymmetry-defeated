@@ -30,6 +30,10 @@ Because your signature (number modification) is
 publicly verifiable yet authorized-only,
 you prove that the image is from you,
 and that its content is verbatim what you wanted to share.
+And just like with any digital signature,
+you can sign transaction information,
+where the ledger is simply a list of numbers,
+each with a name and balance prepended.
 
 <br>
 
@@ -55,99 +59,6 @@ New number & message: 1f0ad0b523e65a7fca28192dbc96d21b319ba95e3a644fa14e8fb00263
 
 <br>
 
-### How I discovered it (Dec 2019)
-
-* **The wrong direction:**
-  Let's say you published a list of encrypted items
-  then became a target for exposing war crimes.
-  Each time I ask for proof of life, you publish
-  one key, until you're out of keys.
-  You'll need to publish new lists.
-  But because you're a target,
-  I have to assume new encrypted
-  items under your name are impersonation.
-  How would you have forced that original list to symbolically point to
-  your NEW list that's not pregenerated to finiteness?
-  How would you have ensured that only you can make your lists point?
-  And how would you have ensured that this pointing is publicly verifiable?
-
-* **The right direction:**
-  Again, you published a list of encrypted items
-  then became a target for exposing war crimes.
-  When I ask for proof of life, instead of releasing one key,
-  make a NEW list of encrypted items, then selectively release only half the keys to that original list, all at once.
-  Now, as I look at your original list of encrypted items,
-  I cross out any that I can decrypt.
-  And when I take a step back,
-  binary data appears;
-  what's crossed out and left uncrossed
-  represents ones and zeros not predetermined;
-  this one-time data can be anything you make it whenever you make it, even though it comes from something old and unchangeable.
-  And so you make this presence & absence represent (a hash of) your new list of encrypted items, and a personal message of any length.
-  This builds an authorized-only relationship with that new list.
-  A relationship anyone can verify.
-
-<br>
-
-### For
-
-* **Exposure is allowed**
-  (typically authentication--rolling-code or not--relies
-  on shared secrets; employers allow you to
-  open doors only if that door accepts your
-  private string of characters--matching what the
-  door expects to see; The door is aware of a secret
-  and must never expose it. But if instead the door
-  contained your authentication number, that ever-changing number
-  can be displayed on the door and even made public.
-  EVERYTHING you gave the door, and EVERYTHING the
-  door contains, can be safely made public raw).
-* **Compromise-evident device**
-  (just as tamper-evident devices prove they've
-  been tampered with, this tool proves its user
-  has been compromised; Your adversary's goal is
-  to take your life and continue modifying
-  your authentication number--fooling us into thinking you're
-  still there. But if your personal folder
-  was protected, no one can modify on your behalf.
-  This is how we'll know not to
-  trust words under your name
-  unless we can verify your
-  number modification. In fact, compromise-evident is my tag because this tool is my centerpiece and my masterpiece).
-* **Canary update authentication**
-* **Group authorization**
-  (authentication numbers can be assembled using ciphertext from multiple users).
-* **Animal theft management**
-  (animal biometric data can be assigned to authentication numbers in a ledger; If you can't modify the
-  number associated with your animal, it's not your animal. Authority registrars should be able to
-  easily identify animals such as by imaging a cow's wrinkly nose).
-* **Voter fraud prevention**
-  (you verify voters whom only registrars identify).
-* **Ownership proof**
-  (assign item to authentication number, modify it with their message to prove ownership).
-* **Cryptographer's acknowledgement**
-  (you may need to verify that your new authentication number
-  is available to the public or verifying party--as you can be censored in some
-  extreme circumstances. Here, the verifying party may arrange to modify their
-  number in response and you can rest assured that your authentication
-  event has been acknowledged).
-
-<br>
-
-### Cryptocurrency
-
-Thanks to "publicly verifiable yet authorized-only", you can create a truly
-instant cryptocurrency. It might be a bit manual, and you won't have a
-blockchain that saves time by having 3 randos verifying instead of everyone
-verifying, but you'll have a system you can understand and control completely.
-This lets you automate comfortably over time.
-
-<p align="center">
-  <img src="docs/cryptocurrency.png">
-</p>
-
-<br>
-
 ### Security
 
 * Uses my https://github.com/compromise-evident/rolling-code
@@ -165,3 +76,12 @@ evidence systems generally too complex and inaccessible,
 which led many to uncertainty in a time of great public
 distrust for government. This inspired me to build logical
 authentication anyone can understand and utilize in 30 seconds.
+In fact, compromise-evident is my tag
+because this tool is my life's work.
+My centerpiece and my masterpiece.
+Just as tamper-evident devices prove they've
+been tampered with, this tool proves its user
+has been compromised; when content under your name
+lacks your signature, we no longer trust that content.
+
+I discovered this digital signature Dec 2019.
