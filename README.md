@@ -22,7 +22,7 @@ Option: |
   <img src="docs/how_it_works.png">
 </p>
 
-And just like RSA, you can publish my_cat.png then sign it
+And just like RSA, you can publish my_fluffy_cat.png then sign it
 by also publishing a disposable public file along with the image,
 where your personal message includes the hash of that image.
 Because your signature (number modification) is
@@ -164,11 +164,3 @@ evidence systems generally too complex and inaccessible,
 which led many to uncertainty in a time of great public
 distrust for government. This inspired me to build logical
 authentication anyone can understand and utilize in 30 seconds.
-
-<br>
-
-### Note
-
-Yes, this is a direct replacement for RSA signature,
-and for all past and modern digital signature systems.
-It is my life's work. My centerpiece and my masterpiece.
