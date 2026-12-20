@@ -24,7 +24,7 @@ Option: |
 
 Just like with RSA, when you post anything on
 the internet as you normally would, like an image,
-you can then "sign" it by also posting a disposable public file,
+you can then "sign" it by also posting a disposable public file alongside the image,
 where the message includes the hash of that image.
 Because your signature (number modification) is
 publicly verifiable yet authorized-only,
