@@ -32,7 +32,7 @@ and that its content is verbatim what you wanted to share.
 
 <br>
 
-### Your number (SHA-512 hash)
+### Your ever-changing number (SHA-512 hash)
 
 ```text
 1cb0e5a50aa748359e1fc84d640320a3daed7c83c535045ca3478c8a30ffb929cbc8c9816683b8e3e02d81d23d2e03ac6ed3a108a23d3fbdf1341c79ddf46e66
