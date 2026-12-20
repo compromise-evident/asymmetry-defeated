@@ -161,4 +161,5 @@ authentication anyone can understand and utilize in 30 seconds.
 
 ### Note
 
-This is a direct replacement for RSA signature.
+This is a direct replacement for RSA signature,
+and all past and modern digital signature systems.
