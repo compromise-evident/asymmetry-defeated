@@ -22,6 +22,14 @@ Option: |
   <img src="docs/how_it_works.png">
 </p>
 
+And just like RSA, you can publish my_cat.png then sign it
+by also publishing a "disposable public file" along with the image,
+where your personal message is the hash of that image.
+Because your signature (number modification) is
+"publicly verifiable yet authorized-only",
+you prove that the image if from you,
+and that its content is verbatim what you wanted to share.
+
 <br>
 
 ### Your number (SHA-512 hash)
