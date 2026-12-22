@@ -33,7 +33,7 @@ Option: |
    What's crossed out & left uncrossed represents the hash
    of your new public key & the signed file's hash.
    By signing a file, you created a new public key,
-   and made your old one point to the new one.
+   and made your old public key point to the new one.
 
 Just like with RSA, when you post anything on
 the internet as you normally would, like an image,
