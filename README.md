@@ -18,12 +18,12 @@ Option: |
 
 ### How it works
 
-1. Create a public key:
+1. Get a public key:
    It's a list of 512 encrypted items.
    These items and their keys are made of nothing meaningful, and their order is not calculated.
    (These items can be anything that poses a difficulty).
 
-2. Sign a file:
+2. Sign your file:
    Your new public key is created to replace your old one.
    Release select keys to the previous list, and destroy the remaining old keys.
 

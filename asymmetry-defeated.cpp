@@ -16,13 +16,13 @@ int main()
 	std::string SHA_512_input;
 	std::string SHA_512_output;
 	
-	std::cout << "\n(1) Create public key"
-	          << "\n(2) Sign a file"
-	          << "\n(3) Verify signature"
+	std::cout << "\n(1) Get a public key"
+	          << "\n(2) Sign your file          (creates signature file containing your file's hash)"
+	          << "\n(3) Verify their signature  (this will update your copy of someone's public key)"
 	          << "\n\nOption: ";
 	std::string o; std::getline(std::cin, o); if((o != "1") && (o != "2") && (o != "3")) {std::cout << "\nBad option.\n"; return 0;}
 	
-	//Create public key.
+	//Get a public key.
 	//WZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMW
 	if(o == "1")
 	{	//Exits if files already exists.
@@ -70,7 +70,7 @@ int main()
 		std::cout << "\nYour personal folder is ready. Publish your public key.\n";
 	}
 	
-	//Sign a file.
+	//Sign your file.
 	//WZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMW
 	if(o == "2")
 	{	//Gets path (personal folder).
@@ -183,7 +183,7 @@ int main()
 		std::cout << "\nSigned! Your public key has changed. Publish the signature file.\n";
 	}
 	
-	//Verify signature.
+	//Verify their signature.
 	//WZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMWZMW
 	if(o == "3")
 	{	//Gets path (public key).
