@@ -18,21 +18,21 @@ Option: |
 
 ### How it works
 
-* Create a public key:
-  It's a list of 512 encrypted items.
-  These items and their keys are made of nothing meaningful, and their order is not calculated.
+1. Create a public key:
+   It's a list of 512 encrypted items.
+   These items and their keys are made of nothing meaningful, and their order is not calculated.
 
-* Sign a file:
-  Create a new public key.
-  Release select keys to the previous list, and destroy the remaining old keys.
+2. Sign a file:
+   Create a new public key.
+   Release select keys to the previous list, and destroy the remaining old keys.
 
-* I verify your signature:
-  Looking at your old public key (list of encrypted items),
-  I cross out any items I can decrypt.
-  What's crossed out & left uncrossed represents the hash
-  of your new public key & the signed file's hash.
-  By signing a file, you created a new public key,
-  and made your old one point to the new one.
+3. I verify your signature:
+   Looking at your old public key (list of encrypted items),
+   I cross out any items I can decrypt.
+   What's crossed out & left uncrossed represents the hash
+   of your new public key & the signed file's hash.
+   By signing a file, you created a new public key,
+   and made your old one point to the new one.
 
 Just like with RSA, when you post anything on
 the internet as you normally would, like an image,
