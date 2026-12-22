@@ -29,8 +29,8 @@ Option: |
 * I Verify your signature:
   Looking at your old public key (list of encrypted items),
   I cross out any items I can decrypt.
-  What's crossed out and left uncrossed represents the hash
-  of your new public key as well as the hash of the file you signed.
+  What's crossed out & left uncrossed represents the hash
+  of your new public key & the hash of the signed file.
 
 Just like with RSA, when you post anything on
 the internet as you normally would, like an image,
