@@ -30,7 +30,7 @@ Option: |
   Looking at your old public key (list of encrypted items),
   I cross out any items I can decrypt.
   What's crossed out & left uncrossed represents the hash
-  of your new public key & the hash of the signed file.
+  of your new public key & the signed file's hash.
   By signing a file, you created a new public key,
   and made your old one point to the new one.
 
