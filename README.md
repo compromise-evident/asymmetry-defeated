@@ -21,6 +21,7 @@ Option: |
 1. Create a public key:
    It's a list of 512 encrypted items.
    These items and their keys are made of nothing meaningful, and their order is not calculated.
+   (These items can be anything that poses a difficulty).
 
 2. Sign a file:
    Your new public key is created to replace your old one.
