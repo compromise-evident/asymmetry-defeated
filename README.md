@@ -45,7 +45,7 @@ And just like with any digital signature,
 you can sign transaction information,
 where the ledger is simply a list of public keys,
 each with a name and balance prepended.
-The downside is that your public key changes per signature.
+The downside of this digital signature is that your public key changes every time you sign a file.
 However, you can use any hash and cipher, no lock-ins.
 
 <br>
