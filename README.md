@@ -23,7 +23,7 @@ Option: |
   These items and their keys are made of nothing meaningful, and their order is not calculated.
 
 * Sign a file:
-  create a new public key.
+  Create a new public key.
   Release select keys to the previous list, and destroy the remaining old keys.
 
 * I verify your signature:
