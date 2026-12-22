@@ -7,9 +7,9 @@
 ### Terminal
 
 ```text
-(1) Create public key
-(2) Sign a file
-(3) Verify signature
+(1) Get a public key
+(2) Sign your file          (creates signature file containing your file's hash)
+(3) Verify their signature  (this will update your copy of someone's public key)
 
 Option: |
 ```
