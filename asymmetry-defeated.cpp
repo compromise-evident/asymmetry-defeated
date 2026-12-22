@@ -218,9 +218,9 @@ int main()
 		std::string new_public_key = line_2; new_public_key.erase(0, 129);
 		
 		//Checks substance.
-		if((ciphertext.length()          != 65536)
-		|| (new_public_key.length()      != 65536)
-		|| (hash_of_signed_file.length() !=   128)) {std::cout << "\nBad files.\n"; return 0;}
+		if((ciphertext.length()     != 65536)
+		|| (new_public_key.length() != 65536)
+		|| (line_2.length()         != 65665)) {std::cout << "\nBad files.\n"; return 0;}
 		
 		if(ciphertext         .find_first_not_of("0123456789abcdef") != std::string::npos) {std::cout << "\nBad public key.\n";     return 0;}
 		if(new_public_key     .find_first_not_of("0123456789abcdef") != std::string::npos) {std::cout << "\nBad signature file.\n"; return 0;}
