@@ -1,3 +1,6 @@
+Version 12.0.0  Public key is list of encrypted items, not their hash.
+                2026_12_22
+
 Version 11.0.0  Public file is now 3 lines, not 6. Removed files representing_
                 and the_SHA-512. Key length matches ciphertext length (128).
                 2026_11_08
