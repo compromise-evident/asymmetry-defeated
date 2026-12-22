@@ -26,7 +26,7 @@ Option: |
   create a new public key.
   Release select keys to the previous list, and destroy the remaining old keys.
 
-* I Verify your signature:
+* I verify your signature:
   Looking at your old public key (list of encrypted items),
   I cross out any items I can decrypt.
   What's crossed out & left uncrossed represents the hash
