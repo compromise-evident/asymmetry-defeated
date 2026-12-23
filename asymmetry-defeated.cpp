@@ -3,7 +3,7 @@
 Version 12.0.0
 A new kind of digital signature where any cipher can be used.
 Information is represented by the presence & absence of keys to
-lists of encrypted items. Public keys are updated per signature.*/
+lists of encrypted items. Public key is updated per signature.*/
 
 #include <filesystem>
 #include <fstream>
