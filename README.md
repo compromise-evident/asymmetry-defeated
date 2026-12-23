@@ -47,6 +47,7 @@ and that its content is verbatim what you wanted to share.
 And just like with any digital signature,
 you can sign digital transaction information.
 You can use any hash and cipher, no lock-ins.
+But unlike RSA, your public & private key is updated per signature.
 
 <br>
 
