@@ -1,8 +1,9 @@
 /*Run it: "apt install g++ geany". Open the .cpp in Geany. Hit F9 once. F5 to run.
 
 Version 12.0.0
-A new kind of digital signature where any cipher can be used (information is
-represented by the presence & absence of keys to lists of encrypted items).*/
+A new kind of digital signature where any cipher can be used.
+Information is represented by the presence & absence of keys to
+lists of encrypted items. Public keys are updated per signature.*/
 
 #include <filesystem>
 #include <fstream>

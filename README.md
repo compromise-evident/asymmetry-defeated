@@ -46,9 +46,7 @@ you prove that the image is from you,
 and that its content is verbatim what you wanted to share.
 And just like with any digital signature,
 you can sign digital transaction information.
-The downside of this digital signature is that your
-public key changes every time you sign a file.
-However, you can use any hash and cipher, no lock-ins.
+You can use any hash and cipher, no lock-ins.
 
 <br>
 
