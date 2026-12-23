@@ -17,7 +17,7 @@ int main()
 	std::string SHA_512_input;
 	std::string SHA_512_output;
 	
-	std::cout << "\n(1) Get a public key"
+	std::cout << "\n(1) Get a public key        (creates personal folder with private & public key)"
 	          << "\n(2) Sign your file          (creates signature file containing your file's hash)"
 	          << "\n(3) Verify their signature  (this will update your copy of someone's public key)"
 	          << "\n\nOption: ";
