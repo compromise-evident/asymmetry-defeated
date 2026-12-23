@@ -45,10 +45,9 @@ publicly verifiable yet authorized-only,
 you prove that the image is from you,
 and that its content is verbatim what you wanted to share.
 And just like with any digital signature,
-you can sign transaction information,
-where the ledger is simply a list of public keys,
-each with a name and balance prepended.
-The downside of this digital signature is that your public key changes every time you sign a file.
+you can sign digital transaction information.
+The downside of this digital signature is that your
+public key changes every time you sign a file.
 However, you can use any hash and cipher, no lock-ins.
 
 <br>
