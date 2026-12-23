@@ -569,7 +569,7 @@ c6f8c3f574d5ce47bc4c6f7531f4c55211fa50aa61f96a9dcf456528387590688258553f0ac58347
 
 <br>
 
-### Your signature file (a disposable public file)
+### Your signature
 
 * Block 1: approximately 256 keys, whose presence & absence represents the hash of block 2.
 * Block 2: someone's new public key, and the hash of their signed file.
