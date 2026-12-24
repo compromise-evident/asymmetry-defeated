@@ -17,9 +17,9 @@ int main()
 	std::string SHA_512_input;
 	std::string SHA_512_output;
 	
-	std::cout << "\n(1) Get a public key        (creates personal folder with private & public key)"
-	          << "\n(2) Sign your file          (creates signature file containing your file's hash)"
-	          << "\n(3) Verify their signature  (this will update your copy of someone's public key)"
+	std::cout << "\n(1) Get a public key         (creates a folder with your public & private key)"
+	          << "\n(2) Sign your file           (creates a signature file)"
+	          << "\n(3) Verify their signature   (this will update your copy of their public key)"
 	          << "\n\nOption: ";
 	std::string o; std::getline(std::cin, o); if((o != "1") && (o != "2") && (o != "3")) {std::cout << "\nBad option.\n"; return 0;}
 	
