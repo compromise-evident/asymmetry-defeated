@@ -21,24 +21,22 @@ Option: |
 Let's say you post an image on the internet and want people to know it's from you.
 So you "sign" the image by posting a signature file alongside that image.
 The signature contains a cryptographic representation of the hash of your image.
-No one else could have created that signature, because only you have the private key to your public key.
+No one else could have created that signature since only you have the private key to your public key.
 
 <br>
 
 ### How it works
 
-1. Get a public key.
+1. Get a public key:
    It's a text file containing a list of 512 encrypted items.
    These items and their keys are made of nothing meaningful, and their order is not calculated.
    (These items can be anything that poses a difficulty).
 
-2. Sign your file.
-   First, your new public key is created to replace your old one.
-   Then, a signature file is created.
-   It's a text file containing approximately 256 keys to the previous list, where remaining keys are destroyed.
-   The presence & absence of those keys represents the hash of your "new public key and hash of signed file".
-   By signing a file, you created a new public key,
-   and made your old public key point to the new one.
+2. Sign a file:
+   A signature file is created.
+   It's a text file containing approximately 256 keys to your public key, where remaining keys are destroyed.
+   The presence & absence of those keys represents the hash of your "new public key and hash of the signed file".
+   What makes this digital signature so liberating is that any hash and cipher can be used!
 
 <br>
 
