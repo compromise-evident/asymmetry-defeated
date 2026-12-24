@@ -16,11 +16,11 @@ Option: |
 
 <br>
 
-### What is a signature?
+### What is a digital signature?
 
 You post an image online and want people to know it's from you.
-So you post a signature file alongside it, using your public key.
-Since only you have the corresponding private key, people trust what you signed.
+So you post a signature file alongside it.
+And to sign a file using your public key, you must know the private key.
 
 <br>
 
