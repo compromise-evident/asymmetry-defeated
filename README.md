@@ -21,7 +21,7 @@ Option: |
 You post an image online and want people to know it's from you.
 So you post a signature file alongside it.
 You just signed a file using your public key.
-To do that, you must know the corresponding private key, so people trust what you sign.
+To do that, you must know the private key, so people trust what you sign.
 
 <br>
 
