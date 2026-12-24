@@ -7,8 +7,8 @@
 ### Terminal
 
 ```text
-(1) Get a public key         (creates a folder with your public & private key)
-(2) Sign your file           (creates a signature file)
+(1) Get a public key         (creates folder with your public & private key)
+(2) Sign your file           (creates signature file to go along with your file)
 (3) Verify their signature   (this will update your copy of their public key)
 
 Option: |
