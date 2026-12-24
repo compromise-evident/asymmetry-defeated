@@ -18,10 +18,9 @@ Option: |
 
 ### What is a signature?
 
-Let's say you post an image on the internet and want people to know it's from you.
-So you "sign" the image by posting a signature file alongside that image.
-The signature contains a cryptographic representation of the hash of your image.
-No one else could have created that signature since only you have the private key to your public key.
+You post an image online and want people to know it's from you.
+So you post a signature file alongside it, using your public key.
+Since only you have the corresponding private key, people trust what you signed.
 
 <br>
 
@@ -33,7 +32,7 @@ No one else could have created that signature since only you have the private ke
    (These items can be anything that poses a difficulty).
 
 2. **Sign your file:**
-   A signature file is created.
+   A signature file is created to go along with your file.
    It's a text file containing ~256 keys to your public key, where remaining keys are destroyed.
    The presence & absence of those keys represents a hash of your "new public key and hash of the signed file".
 
