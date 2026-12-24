@@ -16,6 +16,17 @@ Option: |
 
 <br>
 
+### What is a signature?
+
+* Let's say you post an image on the internet and want people to know that
+  it's from you, and that it's byte-for-byte what you wanted to share.
+
+* So you "sign" the image by also posting a signature file alongside that image.
+  The signature contains a cryptographic representation of the hash of your image.
+  And only you can do that, because you have the private key to your public key.
+
+<br>
+
 ### How it works
 
 1. Get a public key:
@@ -34,20 +45,6 @@ Option: |
    of "your new public key & the signed file's hash".
    By signing a file, you created a new public key,
    and made your old public key point to the new one.
-
-Just like with RSA, when you post anything on
-the internet as you normally would, like an image,
-you can then "sign" it by also posting a signature file alongside the image.
-The signature contains the hash of that image.
-(The image is your message).
-Because your signature is
-publicly verifiable yet authorized-only,
-you prove that the image is from you,
-and that its content is verbatim what you wanted to share.
-And just like with any digital signature,
-you can sign digital transaction information.
-You can use any hash and cipher, no lock-ins.
-But unlike RSA, your public & private key is updated per signature.
 
 <br>
 
