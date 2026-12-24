@@ -18,12 +18,10 @@ Option: |
 
 ### What is a signature?
 
-* Let's say you post an image on the internet and want people to know that
-  it's from you, and that it's byte-for-byte what you wanted to share.
-
-* So you "sign" the image by also posting a signature file alongside that image.
-  The signature contains a cryptographic representation of the hash of your image.
-  And only you can do that, because you have the private key to your public key.
+Let's say you post an image on the internet and want people to know it's from you.
+So you "sign" the image by posting a signature file alongside that image.
+The signature contains a cryptographic representation of the hash of your image.
+No one else could have created that signature, because only you have the private key to your public key.
 
 <br>
 
