@@ -27,15 +27,15 @@ To do that, one must know the private key, so people trust what you sign.
 
 ### How it works
 
-1. **Get a public key:**
+1. Get a public key:
    It's a text file containing a list of 512 encrypted items.
    These items and their keys are made of nothing meaningful, and their order is not calculated.
    (These items can be anything that poses a difficulty).
 
-2. **Sign your file:**
+2. Sign your file:
    A signature file is created to go along with your file.
    It's a text file containing ~256 keys to your public key, where remaining keys are destroyed.
-   The presence & absence of those keys represents a hash of your "new public key and hash of the signed file".
+   The presence & absence of those keys represents a hash of "your new public key, and a hash of the signed file".
 
 <br>
 
@@ -560,8 +560,8 @@ c6f8c3f574d5ce47bc4c6f7531f4c55211fa50aa61f96a9dcf456528387590688258553f0ac58347
 
 ### Your signature
 
-* First chunk: ~256 keys to your public key. Their presence & absence represents the hash of the second chunk.
-* Second chunk: your new public key, and the hash of the signed file.
+* First chunk: ~256 keys to your public key. Their presence & absence represents a hash of the second chunk.
+* Second chunk: your new public key, and a hash of the signed file.
 
 ```text
 vk|4[=i.3}7$Okt*-kR63xYb+|7[dfU263cbE;`K|v@@n$.M;ny-~^Jm`SL~o.s.Pt_I<-@TD~Y?V!o04ee2Jc]oF:h80zn*pQi"T}cN-UTDY+dgj8NO&6"LAGcpE!&s
