@@ -7,9 +7,9 @@
 ### Terminal
 
 ```text
-(1) Get a public key        (creates personal folder with private & public key)
-(2) Sign your file          (creates signature file containing your file's hash)
-(3) Verify their signature  (this will update your copy of someone's public key)
+(1) Get a public key         (creates a folder with your public & private key)
+(2) Sign your file           (creates a signature file)
+(3) Verify their signature   (this will update your copy of their public key)
 
 Option: |
 ```
@@ -27,16 +27,15 @@ No one else could have created that signature since only you have the private ke
 
 ### How it works
 
-1. Get a public key:
+1. **Get a public key:**
    It's a text file containing a list of 512 encrypted items.
    These items and their keys are made of nothing meaningful, and their order is not calculated.
    (These items can be anything that poses a difficulty).
 
-2. Sign a file:
+2. **Sign your file:**
    A signature file is created.
-   It's a text file containing approximately 256 keys to your public key, where remaining keys are destroyed.
-   The presence & absence of those keys represents the hash of your "new public key and hash of the signed file".
-   What makes this digital signature so liberating is that any hash and cipher can be used!
+   It's a text file containing ~256 keys to your public key, where remaining keys are destroyed.
+   The presence & absence of those keys represents a hash of your "new public key and hash of the signed file".
 
 <br>
 
