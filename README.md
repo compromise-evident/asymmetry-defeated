@@ -27,20 +27,16 @@ No one else could have created that signature, because only you have the private
 
 ### How it works
 
-1. Get a public key:
-   It's a list of 512 encrypted items.
+1. Get a public key.
+   It's a text file containing a list of 512 encrypted items.
    These items and their keys are made of nothing meaningful, and their order is not calculated.
    (These items can be anything that poses a difficulty).
 
-2. Sign your file:
-   Your new public key is created to replace your old one.
-   Release select keys to the previous list, and destroy the remaining old keys.
-
-3. I verify your signature:
-   Looking at your old public key (list of encrypted items),
-   I cross out any items I can decrypt.
-   What's crossed out & left uncrossed represents the hash
-   of "your new public key & the signed file's hash".
+2. Sign your file.
+   First, your new public key is created to replace your old one.
+   Then, a signature file is created.
+   It's a text file containing approximately 256 keys to the previous list, where remaining keys are destroyed.
+   The presence & absence of those keys represents the hash of your "new public key and hash of signed file".
    By signing a file, you created a new public key,
    and made your old public key point to the new one.
 
