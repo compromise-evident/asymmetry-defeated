@@ -153,7 +153,7 @@ int main()
 			
 			bits = "";
 			for(int a = 0; a < 128; a++)
-			{	if     (SHA_512_output[a] == '0') {bits += "0000";}
+			{	     if(SHA_512_output[a] == '0') {bits += "0000";}
 				else if(SHA_512_output[a] == '1') {bits += "0001";}
 				else if(SHA_512_output[a] == '2') {bits += "0010";}
 				else if(SHA_512_output[a] == '3') {bits += "0011";}
@@ -175,8 +175,8 @@ int main()
 			if(zeros == 256) {break;}
 		}
 		
-		//Writes ~256 old keys to signature file based on the bits.
-		out_stream.open(path_to_signature); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes ~256 old keys).\n"; return 1;}
+		//Writes 256 old keys to signature file based on the bits.
+		out_stream.open(path_to_signature); if(!out_stream) {std::cout << "\nCan't open file for writing. (Writes 256 old keys).\n"; return 1;}
 		for(int a = 0; a < 512; a++)
 		{	if(bits[a] == '1') {out_stream << old_keys[a] << "\n";}
 		}
