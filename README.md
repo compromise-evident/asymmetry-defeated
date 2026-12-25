@@ -39,6 +39,15 @@ To do that, one must know your private key. And so we trust what you sign.
 
 <br>
 
+### How verification works
+
+1. Checks that the size of your new public key is correct.
+
+2. Takes a hash of "your new public key, and a hash of the signed file".
+   The bits of this hash dictate which encrypted item to decrypt, and which to ignore.
+
+<br>
+
 ### Your public key
 
 ```text
