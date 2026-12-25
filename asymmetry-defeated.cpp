@@ -182,7 +182,7 @@ int main()
 		out_stream << "\n" << represent << "\n";
 		out_stream.close();
 		
-		std::cout << "\nSigned! Your public key was updated. Publish the signature file.\n";
+		std::cout << "\nSigned! Your public key was updated.\nPost the signature file alongside your file.\n";
 	}
 	
 	//Verify their signature.
