@@ -228,10 +228,11 @@ int main()
 		if((keys.size() != 256) || (new_public_key.size() != 514)) {std::cout << "\nFAILED (1).\n"; return 0;}
 		std::string hash_of_signed_file = new_public_key[512]; //The 513th line from second chunk.
 		std::string z_characters        = new_public_key[513]; //The 514th line from second chunk.
-		for(unsigned long long a = 0; a < z_characters.size(); a++) {if(z_characters[a] != 'z') {std::cout << "\nFAILED (2).\n"; return 0;}}
+		if(z_characters.find_first_not_of("z") != std::string::npos) {std::cout << "\nFAILED (2).\n"; return 0;}
 		
 		for(int a = 0; a < 256; a++) {if(          keys[a].size() != 128) {std::cout << "\nFAILED (3).\n"; return 0;}}
 		for(int a = 0; a < 513; a++) {if(new_public_key[a].size() != 128) {std::cout << "\nFAILED (4).\n"; return 0;}}
+		for(int a = 0; a < 513; a++) {if(new_public_key[a].find_first_not_of("0123456789abcdef") != std::string::npos) {std::cout << "\nFAILED (5).\n"; return 0;}}
 		
 		//Gets hash of "new public key and hash of signed file".
 		std::string represent;
