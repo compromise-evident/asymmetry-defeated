@@ -561,8 +561,8 @@ af762b6f8e58dbb4d8f3c11f2c549ad9797389fa63be54a783a43de0b5521e2ac294a9dc094f6263
 
 ### Your signature
 
-* First block: 256 keys to your public key. Their presence & absence represents a hash of the second block.
-* Second block: your new public key, hash of the signed file, and z characters to bit-balance the block's hash.
+* First part: 256 keys to your public key. Their presence & absence represents a hash of the second part.
+* Second part: your new public key, hash of the signed file, and z characters to bit-balance this part's hash.
 
 ```text
 aHO5Kipr9#{#Pnes9y*0xLO]9K8#.2F0_/r2]%;]e3*\$2MgWSrS0qh?-f1b'H,!*D},"NfB5t9#kCWF$8,c}ae`zYjv_2p/V/!cco*jh[utkY79F3YadCC4=ET{IN<f
